@@ -1,0 +1,94 @@
+.blog-comments {
+  margin-top: 2rem;
+  padding: 1.5rem;
+}
+
+.blog-comments .section-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.comment-form {
+  margin-bottom: 2rem;
+}
+
+.comment-textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--theme-border);
+  background-color: var(--theme-card);
+  color: var(--theme-text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+  margin-bottom: 0.75rem;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: var(--theme-primary);
+}
+
+.submit-btn {
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.comment-item {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--theme-border);
+}
+
+.comment-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.comment-author {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.comment-date {
+  font-size: 0.75rem;
+  color: var(--theme-text-muted);
+}
+
+.comment-text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 0.5rem 0;
+}
+
+.comment-footer {
+  display: flex;
+  gap: 1rem;
+}
+
+.like-comment-btn {
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  color: var(--theme-text-muted);
+  cursor: pointer;
+}
+
+.like-comment-btn:hover {
+  color: var(--theme-primary);
+}

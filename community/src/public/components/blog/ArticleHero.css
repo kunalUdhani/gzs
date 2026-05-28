@@ -1,0 +1,72 @@
+.article-hero {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+.article-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.4), rgba(0,0,0,0.7));
+}
+
+.article-hero .hero-content {
+  position: relative;
+  max-width: 800px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.category-badge {
+  background: #D4AF37;
+  color: #111;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.article-hero .title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.author-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.author-meta .avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.author-meta .author-info {
+  text-align: left;
+}
+
+.author-meta .author-name {
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+}
+
+.author-meta .meta {
+  font-size: 0.875rem;
+  opacity: 0.85;
+}

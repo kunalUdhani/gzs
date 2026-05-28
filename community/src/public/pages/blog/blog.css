@@ -1,0 +1,119 @@
+/* Blog page global styles */
+
+/* Root theme variables (provided by ThemeContext) */
+:root {
+  --theme-primary: #D4AF37; /* gold */
+  --theme-primary-dark: #b3932c;
+  --theme-bg: #f9f9f9;
+  --theme-text: #222;
+  --theme-text-muted: #666;
+  --theme-card: #fff;
+  --theme-border: #e5e5e5;
+  --theme-text-inverse: #fff;
+}
+
+.theme-blog {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+}
+
+/* Buttons */
+.gzs-btn-primary {
+  background: var(--theme-primary);
+  color: var(--theme-text-inverse);
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+.gzs-btn-primary:hover {
+  background: var(--theme-primary-dark);
+  transform: translateY(-2px);
+}
+
+.gzs-btn-outline {
+  background: transparent;
+  color: var(--theme-primary);
+  border: 2px solid var(--theme-primary);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+.gzs-btn-outline:hover {
+  background: var(--theme-primary);
+  color: var(--theme-text-inverse);
+}
+
+/* Icon button */
+.bl-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background: var(--theme-card);
+  border: 1px solid var(--theme-border);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.bl-icon-btn:hover {
+  background: var(--theme-primary);
+  border-color: var(--theme-primary);
+  color: var(--theme-text-inverse);
+}
+
+/* Glass card (used by sidebar) */
+.glass-card {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Responsive grid for article and sidebar (fallback if ResponsiveGrid component fails) */
+@media (min-width: 1024px) {
+  .container-global.grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 2rem;
+  }
+}
+
+/* Prose styling for article body */
+.prose {
+  line-height: 1.8;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.prose h2 {
+  font-size: 1.75rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  color: var(--theme-text);
+}
+.prose p {
+  margin-bottom: 1rem;
+}
+.prose a {
+  color: var(--theme-primary);
+  text-decoration: underline;
+}
+
+/* Scrollbar hide for gallery */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .responsive-grid .grid-left,
+  .responsive-grid .grid-right {
+    width: 100%;
+  }
+}

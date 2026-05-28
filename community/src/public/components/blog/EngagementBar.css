@@ -1,0 +1,33 @@
+.engagement-bar {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+  background-color: var(--theme-card);
+  border: 1px solid var(--theme-border);
+}
+
+.engage-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: 1px solid var(--theme-border);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  color: var(--theme-text);
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.engage-btn:hover {
+  background-color: var(--theme-primary);
+  color: var(--theme-text-inverse);
+  border-color: var(--theme-primary);
+}
+
+.engage-btn .icon {
+  font-size: 1.1rem;
+}
